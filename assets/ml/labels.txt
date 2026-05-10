@@ -1,0 +1,4 @@
+0 Bread
+1 Egg
+2 Pasta
+3 Soup
